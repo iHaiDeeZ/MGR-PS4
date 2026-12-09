@@ -91,9 +91,9 @@ extracted.
 Its `default.xex` must have SHA-1 `2dffd4d46e727d4a64c331d54251c4d9a0a26edf` (title `4B4E080A`, version 0.0.0.4): the
 code generator's configuration is made for that file. Other versions aren't supported.
 
-> **Note:** the build also needs **ps4-kit** in `~/ps4-kit`, the shared PS4 base of these ports (toolchain setup,
-> runtime, Mesa RADV for the PS4, VideoOut swapchain, packaging). This release was built with ps4-kit `79fba0f`;
-> ps4-kit isn't published yet.
+> **Note:** the build also needs **[ps4-kit](https://github.com/iHaiDeeZ/ps4-kit)** in `~/ps4-kit`, the shared PS4 base of these ports (toolchain
+> setup, runtime, Mesa RADV for the PS4, VideoOut swapchain, packaging). This release was built with ps4-kit
+> [`6a80791`](https://github.com/iHaiDeeZ/ps4-kit/commit/6a80791).
 
 ### Building the package
 
